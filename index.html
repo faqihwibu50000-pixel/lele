@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Downloader - No Watermark</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📥 Video Downloader</h1>
+            <p>Download dari YouTube, TikTok, Instagram & Spotify</p>
+        </header>
+
+        <div class="platforms">
+            <div class="platform-box active" data-platform="youtube">
+                <span>▶️ YouTube</span>
+            </div>
+            <div class="platform-box" data-platform="tiktok">
+                <span>🎵 TikTok</span>
+            </div>
+            <div class="platform-box" data-platform="instagram">
+                <span>📷 Instagram</span>
+            </div>
+            <div class="platform-box" data-platform="spotify">
+                <span>🎧 Spotify</span>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="urlInput" placeholder="Tempel link disini..." />
+            <button id="downloadBtn">Download</button>
+        </div>
+
+        <div id="statusText">Pencet untuk download</div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Memproses...</p>
+        </div>
+
+        <div id="preview" class="preview hidden">
+            <h3>Preview:</h3>
+            <div id="previewContent"></div>
+            <button id="downloadFinalBtn" class="download-final">📥 Download File</button>
+        </div>
+
+        <div id="error" class="error hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
